@@ -46,7 +46,7 @@ export const SITE: Site = {
   answerLink: wa(hello),
 
   tagline: "Content:Design:Applications",
-  link: { label: "lfrstudios.pages.dev", href: "https://lfrstudios.pages.dev" },
+  link: { label: "lfrstudio.pages.dev", href: "https://lfrstudio.pages.dev" },
 
   colors: { bg: "#c6ff3d", ink: "#4a6300", paper: "#0f1400", tile: "#0f1400", bg2: "#0f1400" },
   wipe: true,
