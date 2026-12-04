@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/2qw0alj4416j5.css","style"]
+:HL["/_next/static/chunks/12725frc_n8sd.css","style"]
 :HL["/images/lfr-robot.webp","image",{"type":"image/webp","fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"4qmCzhUZpD6M7Ijt49ktl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ZY9LcAoo6njwQkPFgY9Fk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
