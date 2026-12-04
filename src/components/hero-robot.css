@@ -56,9 +56,9 @@
 
 @media (max-width: 700px) {
   .pd-robot {
-    right: 1%;
-    bottom: 62px;
-    width: 96%;
+    right: 2%;
+    bottom: 70px;
+    width: min(75%, 360px);
   }
   .pd-has-media::after {
     right: -12%;
