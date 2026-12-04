@@ -29,6 +29,39 @@ export function Site() {
   const closeContact = useCallback(() => setContactOpen(false), []);
 
   useEffect(() => {
+    const page = document.querySelector<HTMLElement>(".page");
+    const hero = document.querySelector<HTMLElement>(".pd");
+    if (!page) return;
+    let timer = 0;
+    let observer: MutationObserver | null = null;
+    let revealed = false;
+    const reveal = () => {
+      if (revealed) return;
+      revealed = true;
+      window.clearTimeout(timer);
+      requestAnimationFrame(() => page.classList.add("intro-go"));
+    };
+    const ready = () => {
+      if (!hero || (!hero.classList.contains("pd-on") && !hero.classList.contains("pd-still"))) return false;
+      reveal();
+      return true;
+    };
+    if (!ready()) {
+      if (hero) {
+        observer = new MutationObserver(() => {
+          if (ready()) observer?.disconnect();
+        });
+        observer.observe(hero, { attributes: true, attributeFilter: ["class"] });
+      }
+      timer = window.setTimeout(reveal, 800);
+    }
+    return () => {
+      observer?.disconnect();
+      window.clearTimeout(timer);
+    };
+  }, []);
+
+  useEffect(() => {
     if (contactOpen) return;
     let touchY = 0;
     const ignore = (target: EventTarget | null) =>
