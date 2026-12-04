@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/3tvh720qecgfl.css","style"]
+:HL["/images/lfr-robot.webp","image",{"type":"image/webp","fetchPriority":"high"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"HhA865x5GT4LyxzVT5b5e","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
