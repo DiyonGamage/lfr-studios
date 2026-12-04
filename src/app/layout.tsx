@@ -12,7 +12,26 @@ const syne = Syne({ subsets: ["latin"], variable: "--font-syne", display: "swap"
 const serif = DM_Serif_Display({ subsets: ["latin"], weight: "400", variable: "--font-serif", display: "swap", preload: false });
 const mono = Space_Mono({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-mono", display: "swap", preload: false });
 
-export const metadata: Metadata = { title: SITE.title, description: SITE.description };
+export const metadata: Metadata = {
+  metadataBase: new URL("https://lfrstudio.pages.dev"),
+  title: SITE.title,
+  description: SITE.description,
+  openGraph: {
+    title: "LFR Studios",
+    description: "Need something? We got you.",
+    url: "/",
+    siteName: "LFR Studios",
+    locale: "en_US",
+    type: "website",
+    images: [{ url: "/og.png", width: 1200, height: 630, type: "image/png", alt: "LFR Studios — We got you." }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "LFR Studios",
+    description: "Need something? We got you.",
+    images: [{ url: "/og.png", alt: "LFR Studios — We got you." }],
+  },
+};
 export const viewport: Viewport = { themeColor: SITE.colors.bg };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
