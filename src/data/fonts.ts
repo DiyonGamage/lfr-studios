@@ -4,7 +4,7 @@
  * track is the headline's letter-spacing: wide fonts read best pulled in, narrow ones (Anton, DM Serif) need their normal spacing.
  */
 export const FONTS = {
-  archivo: { name: "Archivo Black", css: "var(--font-archivo)", track: "-0.035em" },
+  archivo: { name: "Archivo Black", css: "var(--font-archivo)", track: "-0.045em" },
   anton: { name: "Anton", css: "var(--font-anton)", track: "0.01em" },
   bricolage: { name: "Bricolage", css: "var(--font-bricolage)", track: "-0.02em" },
   unbounded: { name: "Unbounded", css: "var(--font-unbounded)", track: "-0.015em" },

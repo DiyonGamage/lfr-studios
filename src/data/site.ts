@@ -42,7 +42,7 @@ export const SITE: Site = {
     { text: "Need motion?", link: wa("Hi LFR Studios — I need motion graphics.") },
     { text: "Need content?", link: wa("Hi LFR Studios — I need content.") },
   ],
-  answer: "We got you.",
+  answer: "We got you",
   answerLink: wa(hello),
 
   tagline: "Content:Design:Applications",

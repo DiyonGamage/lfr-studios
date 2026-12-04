@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Anton, Archivo, Bricolage_Grotesque, DM_Serif_Display, Syne, Unbounded } from "next/font/google";
+import { Anton, Archivo, Bricolage_Grotesque, DM_Serif_Display, Space_Mono, Syne, Unbounded } from "next/font/google";
 import { SITE } from "@/data/site";
 import "./globals.css";
 
@@ -10,12 +10,13 @@ const bricolage = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-br
 const unbounded = Unbounded({ subsets: ["latin"], variable: "--font-unbounded", display: "swap", preload: false });
 const syne = Syne({ subsets: ["latin"], variable: "--font-syne", display: "swap", preload: false });
 const serif = DM_Serif_Display({ subsets: ["latin"], weight: "400", variable: "--font-serif", display: "swap", preload: false });
+const mono = Space_Mono({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-mono", display: "swap", preload: false });
 
 export const metadata: Metadata = { title: SITE.title, description: SITE.description };
 export const viewport: Viewport = { themeColor: SITE.colors.bg };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const fonts = [archivo, anton, bricolage, unbounded, syne, serif].map((f) => f.variable).join(" ");
+  const fonts = [archivo, anton, bricolage, unbounded, syne, serif, mono].map((f) => f.variable).join(" ");
   return (
     <html lang="en" className={fonts}>
       <head>
